@@ -502,3 +502,6 @@ COMP(
 COMP(
   "EdinburghMegaminxDay2026"
 );
+COMP(
+  "StevenageNovember2026"
+);
