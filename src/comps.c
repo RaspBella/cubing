@@ -508,3 +508,6 @@ COMP(
 COMP(
   "UK20thAnniversary2026"
 );
+COMP(
+  "LeicestershireAutumn2026"
+);
