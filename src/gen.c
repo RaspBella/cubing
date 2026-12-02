@@ -98,16 +98,7 @@ void start_html(const char *title, FILE *fp) {
     "    <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"/favicon/favicon-16x16.png\">\n"
     "    <link rel=\"manifest\" href=\"/favicon/site.webmanifest\">\n"
     "  </head>\n"
-    "  <body>\n"
-    "    <ul class=\"nav\">\n"
-    "      <li><a href=\"/\">home</a></li>\n"
-    "      <li><a href=\"/RaspBella\">about</a></li>\n"
-    "      <li><a class=\"active\" href=\"/cubing\">cubing</a></li>\n"
-    "      <li><a href=\"/linux\">linux</a></li>\n"
-    "      <li><a href=\"/media\">media</a></li>\n"
-    "      <li><a href=\"/trans\">transportation</a></li>\n"
-    "      <li><a href=\"/blog\">blog</a></li>\n"
-    "    </ul>\n",
+    "  <body>\n",
     title
   );
 }
@@ -157,7 +148,7 @@ void pbs2html(FILE *fp) {
     "        <tr>\n"
     "          <th>Event</th>\n"
     "          <th>PB Single</th>\n"
-    "          <th>PB Average <a href=\"/cubing/pbs#average\">(1)<a/></th>\n"
+    "          <th>PB Average <a href=\"/pbs#average\">(1)<a/></th>\n"
     "        </tr>\n"
   );
 
