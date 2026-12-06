@@ -511,3 +511,6 @@ COMP(
 COMP(
   "LeicestershireAutumn2026"
 );
+COMP(
+  "NewcastleBBO2026"
+);
