@@ -1,4 +1,6 @@
-docs/pbs*
-docs/comps*
-gen*
+docs/pbs
+docs/comps
+docs/db
+gen
 !src/gen.c
+*.o
