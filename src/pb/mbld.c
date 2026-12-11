@@ -1,5 +1,3 @@
 PB(
-  .solved = 5,
-  .attempted = 5,
-  .time = "31:17"
+  .single = "5/5 in 31:17"
 )

@@ -1,4 +1,4 @@
 PB(
-  .single = 18,
-  .mean.whole = 26
+  .single = "18",
+  .mo3 = "26.00"
 )

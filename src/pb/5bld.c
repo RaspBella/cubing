@@ -1,3 +1,4 @@
 PB(
-  .single = "22:55"
+  .single = "22:55",
+  .mo3 = "DNF"
 )

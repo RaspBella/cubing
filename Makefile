@@ -20,7 +20,7 @@ $(BIN): $(OBJ)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 %.o: src/pb/%.c
-	printf '#define PB(...) .event = event_$*, .pb_$* = { __VA_ARGS__ }\nconst struct pb pb_$* = {\n#include "$<"\n};' | $(CC) $(CFLAGS) -include src/pbs.h -c -x c - -o $@
+	printf '#define PB(...) __VA_ARGS__\nconst struct pb pb_$* = {\n#include "$<"\n};' | $(CC) $(CFLAGS) -include src/pbs.h -c -x c - -o $@
 
 comps.o: src/comps.c
 	printf '#define COMP(ID, ...) { ID, __VA_ARGS__ },\nconst char *comps[][2] = {\n#include "$<"\n};' | $(CC) $(CFLAGS) \
