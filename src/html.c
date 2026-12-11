@@ -26,8 +26,8 @@ static void pbs_page(void) {
     OPEN HEAD(TITLE("pbs - cubing - RaspBella"))
     "<body><ul class=\"sidenav\">"
     "<li><a href=\"/\">home</a></li>"
+    "<li><a href=\"/db\">db</a></li>"
     "<li><a class=\"active\" href=\"/pbs\">pbs</a></li>"
-    "<li><a href=\"https://worldcubeassociation.org/persons/2018CAMP17\">wca</a></li>"
     "<li><a href=\"/comps\">comps</a></li>"
     "<li><a href=\"/upcoming-comps?2018CAMP17\">upcoming comps</a></li>"
     "<li><a href=\"/bld\">blind info</a></li>"
