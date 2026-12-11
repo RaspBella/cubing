@@ -45,7 +45,31 @@ static void pbs_json(void) {
   fclose(fp);
 }
 
+static void comp_json(FILE *fp, const char *comp[2]) {
+  fprintf(fp, "\"%s\":", comp[0]);
+
+  comp[1] ? fprintf(fp, "\"%s\"", comp[1]) : fprintf(fp, "null");
+}
+
 static void comps_json(void) {
+  extern const char *comps[][2];
+  extern const size_t comp_count;
+
+  FILE *fp = die_on_error_fopen("docs/db/comps/index.json", "w");
+
+  fprintf(fp, "{");
+
+  comp_json(fp, comps[0]);
+
+  for (size_t i = 1; i < comp_count; ++i) {
+    fprintf(fp, ",");
+
+    comp_json(fp, comps[i]);
+  }
+
+  fprintf(fp, "}");
+
+  fclose(fp);
 }
 
 void write_json(void) {
